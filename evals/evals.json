@@ -1,0 +1,17 @@
+{
+  "skill_name": "fullstack-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We're about to onboard 20 clinics onto this system. Before we do, I need an honest read on whether the architecture will hold up — is it production-ready, where will it break first, and what should we fix before launch? Audit the whole stack.",
+      "expected_output": "Grounded full-stack audit: Executive summary with a calibrated viable/fragile/over-engineered verdict + Top 3, Phase 1 findings (backend, security, frontend, UI/UX) each tagged [Severity · Effort] with file:line evidence and a runnable experiment, a verdict backed by the signposts, and a 3-tier roadmap. No source files edited.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Can you review my full stack and give me a scaling roadmap? Not sure if I'm over-building or under-building it.",
+      "expected_output": "Audit that explicitly weighs over-engineering vs. fragility, grounds the verdict in evidence, and produces a tiered roadmap proportionate to the system's real size. Read-only.",
+      "files": []
+    }
+  ]
+}
